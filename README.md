@@ -1,4 +1,4 @@
-# Employees-Salary-Calculator
+# Employee-Salary-Calculator
 Employee Salary Calculator
 
 Problem Statement :-
