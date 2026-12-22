@@ -37,6 +37,27 @@ Key Features :-
 - Detailed employee salary statement.
 - Total salary calculation for multiple employees.
 
+
+Salary Calculation :-
+
+The program calculates employee salaries using the following rates:
+
+| Salary Component | Rate |
+|---|---:|
+| HRA | 20% of Basic Salary |
+| Medical Allowance | 10% of Basic Salary |
+| Other Allowance | 5% of Basic Salary |
+| PF Deduction | 12% of Basic Salary |
+| Other Deduction | 3% of Basic Salary |
+| Overtime | ₹250 per hour |
+
+Salary Formula
+Gross Salary = Basic Salary + All Allowances + Overtime Pay
+Total Deduction = PF + Other Deduction
+Net Salary = Gross Salary - Total Deduction
+
+
+
 Technology Used :-
 
 - Programming Language: Python
